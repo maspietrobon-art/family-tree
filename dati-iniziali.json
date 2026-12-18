@@ -1,5 +1,5 @@
 {
- "version": 651,
+ "version": 652,
  "people": [
   {
    "id": "p1",
@@ -2327,7 +2327,8 @@
    "marriage": "",
    "soprannome": "Merlo",
    "origin": "Cusignana",
-   "originDed": false
+   "originDed": false,
+   "detto": "Merlo"
   },
   {
    "id": "p78",
@@ -2466,7 +2467,8 @@
    "marriage": "",
    "jobCat": "Agricoltura",
    "job": "villico",
-   "soprannome": "Merlo"
+   "soprannome": "Merlo",
+   "detto": "Merlo"
   },
   {
    "id": "p81",
@@ -2893,7 +2895,8 @@
      "src": "Dati da schermata FamilySearch"
     }
    ],
-   "marriage": ""
+   "marriage": "",
+   "detto": "Rechia"
   },
   {
    "id": "p90",
@@ -3463,7 +3466,8 @@
     }
    ],
    "marriage": "",
-   "soprannome": "Nardo"
+   "soprannome": "Nardo",
+   "detto": "Nardo"
   },
   {
    "id": "p108",
@@ -3538,7 +3542,8 @@
    "marriage": "",
    "soprannome": "Nardo",
    "origin": "Padernello",
-   "originDed": false
+   "originDed": false,
+   "detto": "Nardo"
   },
   {
    "id": "p110",
@@ -4378,7 +4383,8 @@
    ],
    "marriage": "",
    "fatherSure": true,
-   "motherSure": true
+   "motherSure": true,
+   "detto": "Campaner"
   },
   {
    "id": "p136",
@@ -5921,7 +5927,8 @@
    "marriage": "",
    "soprannome": "Padovan",
    "origin": "Sant’Andrea di Barbarana",
-   "originDed": false
+   "originDed": false,
+   "detto": "Padovan"
   },
   {
    "id": "p185",
@@ -6437,7 +6444,8 @@
      "src": "Dati da schermata FamilySearch"
     }
    ],
-   "marriage": ""
+   "marriage": "",
+   "detto": "Padovan"
   },
   {
    "id": "p200",
@@ -6509,7 +6517,8 @@
      "src": "Registro delle pubblicazioni (pievano Giambattista Penini), 17 ottobre 1751"
     }
    ],
-   "marriage": "dopo il 7 novembre 1751 (pubblicazioni dal 17 ottobre 1751)"
+   "marriage": "dopo il 7 novembre 1751 (pubblicazioni dal 17 ottobre 1751)",
+   "detto": "Padovan"
   },
   {
    "id": "p202",
@@ -6860,7 +6869,8 @@
    "events": [],
    "marriage": "",
    "origin": "Rovarè",
-   "originDed": false
+   "originDed": false,
+   "detto": "Padovan"
   },
   {
    "id": "p213",
@@ -6990,7 +7000,8 @@
    ],
    "marriage": "",
    "jobCat": "Agricoltura",
-   "job": "villico"
+   "job": "villico",
+   "detto": "Merletto"
   },
   {
    "id": "p217",
@@ -7133,7 +7144,8 @@
    "common": "Meno Pietrobon",
    "soprannome": "Bon; Merletto",
    "job": "agricoltore",
-   "jobCat": "Agricoltura"
+   "jobCat": "Agricoltura",
+   "detto": "Merletto"
   },
   {
    "id": "p220",
@@ -7303,7 +7315,8 @@
    ],
    "marriage": "",
    "jobCat": "Agricoltura",
-   "job": "villico"
+   "job": "villico",
+   "detto": "Merletto"
   },
   {
    "id": "p226",
@@ -8500,7 +8513,8 @@
    "marriage": "",
    "soprannome": "Merletto",
    "origin": "Cusignana",
-   "originDed": false
+   "originDed": false,
+   "detto": "Merletto"
   },
   {
    "id": "p262",
@@ -9812,7 +9826,8 @@
    "marriage": "",
    "soprannome": "Ferro",
    "origin": "Bavaria (Nervesa)",
-   "originDed": true
+   "originDed": true,
+   "detto": "Ferro"
   },
   {
    "id": "p297",
@@ -10636,7 +10651,8 @@
    "marriage": "29 aprile 1807 Monastier",
    "jobCat": "Agricoltura",
    "job": "villica",
-   "soprannome": "Marion"
+   "soprannome": "Marion",
+   "detto": "Marion, Serafin"
   },
   {
    "id": "p323",
@@ -11809,7 +11825,8 @@
    "marriage": "26 febbraio 1783",
    "jobCat": "Agricoltura",
    "job": "villico",
-   "soprannome": "Urban"
+   "soprannome": "Urban",
+   "detto": "Urban"
   },
   {
    "id": "p354",
@@ -11847,7 +11864,8 @@
    ],
    "marriage": "26 febbraio 1783",
    "jobCat": "Agricoltura",
-   "job": "contadina"
+   "job": "contadina",
+   "detto": "Calabrio"
   },
   {
    "id": "p355",
@@ -12537,7 +12555,8 @@
      "src": "Dati da schermata FamilySearch"
     }
    ],
-   "marriage": "circa 1740 Treviso"
+   "marriage": "circa 1740 Treviso",
+   "detto": "Calabrio"
   },
   {
    "id": "p378",
@@ -12735,7 +12754,8 @@
    ],
    "marriage": "circa 1747 Treviso",
    "jobCat": "Agricoltura",
-   "job": "lavoratore"
+   "job": "lavoratore",
+   "detto": "Urban"
   },
   {
    "id": "p384",
@@ -15106,7 +15126,8 @@
    "fatherSure": true,
    "motherSure": true,
    "job": "agricoltore",
-   "jobCat": "Agricoltura"
+   "jobCat": "Agricoltura",
+   "detto": "Merlo"
   },
   {
    "id": "p461",
@@ -16236,7 +16257,8 @@
    "fatherSure": true,
    "motherSure": true,
    "job": "agricoltrice",
-   "jobCat": "Agricoltura"
+   "jobCat": "Agricoltura",
+   "detto": "Merletta"
   },
   {
    "id": "p483",
@@ -35948,7 +35970,8 @@
    "speaker": "",
    "events": [],
    "marriage": "",
-   "job": "contadino"
+   "job": "contadino",
+   "detto": "Recchia"
   },
   {
    "id": "p1368",
@@ -35995,7 +36018,8 @@
    "speaker": "",
    "events": [],
    "marriage": "maggio 1808, Istrana (pubblicazioni 1° e 8 maggio; consenso dei genitori dello sposo 10 maggio 1808)",
-   "job": "contadino"
+   "job": "contadino",
+   "detto": "Rechia"
   },
   {
    "id": "p1370",
@@ -40098,7 +40122,8 @@
    "events": [],
    "marriage": "",
    "origin": "Zenson di Piave",
-   "originDed": false
+   "originDed": false,
+   "detto": "Biasotto"
   },
   {
    "id": "p1554",
@@ -40146,7 +40171,8 @@
    "events": [],
    "marriage": "",
    "origin": "Zenson di Piave",
-   "originDed": true
+   "originDed": true,
+   "detto": "Biasotto"
   },
   {
    "id": "p1556",
@@ -41091,7 +41117,8 @@
    "events": [],
    "ramo": "Pietrobon-Florian (nonna Gemma)",
    "job": "villico",
-   "jobCat": "Agricoltura"
+   "jobCat": "Agricoltura",
+   "detto": "Paesan"
   },
   {
    "father": "",
@@ -41141,7 +41168,8 @@
    "events": [],
    "ramo": "Pietrobon-Florian (nonna Gemma)",
    "job": "villico",
-   "jobCat": "Agricoltura"
+   "jobCat": "Agricoltura",
+   "detto": "Paesan"
   },
   {
    "father": "",
@@ -41168,7 +41196,8 @@
    "job": "villica",
    "jobCat": "Agricoltura",
    "origin": "Fossalunga (Vedelago)",
-   "originDed": true
+   "originDed": true,
+   "detto": "Vettoral"
   },
   {
    "father": "p1594",
@@ -41237,7 +41266,8 @@
    "country": "Italia",
    "terms": [],
    "events": [],
-   "ramo": "Pietrobon-Florian (nonna Gemma)"
+   "ramo": "Pietrobon-Florian (nonna Gemma)",
+   "detto": "Paisan"
   },
   {
    "father": "p1600",
@@ -41325,7 +41355,8 @@
    "country": "Italia",
    "terms": [],
    "events": [],
-   "ramo": "Pietrobon-Florian (nonna Gemma)"
+   "ramo": "Pietrobon-Florian (nonna Gemma)",
+   "detto": "Paesan"
   },
   {
    "father": "p1629",
@@ -41912,7 +41943,8 @@
    "country": "Italia",
    "terms": [],
    "events": [],
-   "ramo": "Pietrobon-Florian (nonna Gemma)"
+   "ramo": "Pietrobon-Florian (nonna Gemma)",
+   "detto": "Paisan"
   },
   {
    "father": "",
